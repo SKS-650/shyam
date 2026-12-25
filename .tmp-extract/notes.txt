@@ -1,0 +1,272 @@
+Handwritten Notes | Shyam Kishor Sah -- BE Computer Engineering, NCIT
+&#x1F40D; Python
+&#x1F916; AI / ML
+&#x1F4F7; CV
+&#x26A1; FastAPI
+SHYAM
+KISHOR
+SAH
+Full Stack Developer & AI/ML Engineer
+0%
+Initializing systems
+Shyam
+&#x1F3E0; Home
+&#x1F464; About
+&#x1F9E0; Skills
+&#x1F680; Projects
+&#x1F4DC; Certificates
+&#x1F4BC; Experience
+&#x1F5BC;&#xFE0F; Gallery
+&#x1F4D3; Notes
+&#x1F4E7; Contact
+Resume
+&#x1F3E0; Home
+&#x1F464; About
+&#x1F9E0; Skills
+&#x1F680; Projects
+&#x1F4DC; Certificates
+&#x1F4BC; Experience
+&#x1F5BC;&#xFE0F; Gallery
+&#x1F4D3; Notes
+&#x1F4E7; Contact
+Download Resume
+Handwritten Notes
+My Handwritten
+Engineering Notes
+Real, handwritten notes from my BE Computer Engineering journey at
+NCIT, Pokhara University
+— covering 5th & 6th semester subjects.
+Scanned to PDF and shared freely so fellow students can benefit.
+NCIT, Pokhara University
+BE Computer Engineering
+5th, 6th & 7th Semester
+Free Access
+Open Google Drive Folder
+Shyam Kishor Sah
+BE Comp. Engg — NCIT
+AI Notes
+PDF
+Free
+Browse by Semester
+Handwritten Notes
+All notes are my personal handwritten PDFs — scanned and uploaded to Google Drive.
+Click any card to open that file directly.
+5th Semester
+6 subjects
+6th Semester
+8 subjects
+7th Semester
+6 subjects
+5th Sem
+Artificial Intelligence & Machine Learning
+Neural networks, supervised & unsupervised learning, search algorithms, knowledge representation. Handwritten with worked examples.
+AI
+ML
+Neural Networks
+Handwritten PDF
+Open
+5th Sem
+Embedded Systems (ES)
+Introduction to ES, programming for ES, communication & interfacing, automation and robotics. Covers complete syllabus units.
+Embedded
+Arduino
+Interfacing
+Handwritten PDF
+Open
+5th Sem
+Engineering Management (EM)
+Planning & organising, motivation & leadership, human resource management, emerging trends in engineering management.
+Management
+Leadership
+HRM
+Handwritten PDF
+Open
+5th Sem
+Probability & Network Systems (PNS)
+Probability theory, random variables, stochastic processes, network reliability and signal analysis.
+Probability
+Networks
+Signals
+Handwritten PDF
+Open
+5th Sem
+Software Engineering (SE)
+SDLC models, requirement engineering, design principles, testing methodologies, project management and software quality.
+SDLC
+Testing
+Design
+Handwritten PDF
+Open
+5th Sem
+Signals & Sampling
+Sampling theorems, signal level calculations, voltage & sampling rate problems with worked numerical solutions.
+Signals
+Sampling
+Numericals
+Handwritten PDF
+Open
+6th Sem
+Compiler Design
+Overview of compilation, lexical analysis, parsing, intermediate representation, code structures, machine-independent optimisation. Full syllabus coverage.
+Lexer
+Parser
+Code Gen
+Handwritten PDF
+Open
+6th Sem
+Machine Learning (Advanced)
+Advanced ML techniques, model evaluation, ensemble methods, deep learning architectures and real-world project notes.
+Deep Learning
+CNN
+Evaluation
+Handwritten PDF
+Open
+6th Sem
+Simulation & Modelling
+Monte Carlo method, discrete event simulation, queue models, COOP simulation, random number generation with worked questions.
+Monte Carlo
+Queuing
+Simulation
+Handwritten PDF
+Open
+6th Sem
+Computer Networks & Security
+Network protocols, OSI model, TCP/IP stack, cryptography fundamentals, firewalls and network security concepts.
+Networking
+TCP/IP
+Security
+Handwritten PDF
+Open
+6th Sem
+Database Management Systems
+ER diagrams, relational algebra, SQL queries, normalisation forms, transactions, ACID properties and indexing strategies.
+SQL
+Normalisation
+Transactions
+Handwritten PDF
+Open
+6th Sem
+Computer Vision
+Image processing fundamentals, feature detection, object recognition, OpenCV practicals and CNN-based vision architectures.
+OpenCV
+CNN
+Detection
+Handwritten PDF
+Open
+6th Sem
+Advanced Programming
+Design patterns, OOP advanced concepts, algorithms implementation, system design and project-based programming notes.
+OOP
+Patterns
+System Design
+Handwritten PDF
+Open
+6th Sem
+Theory of Computation
+Finite automata, regular expressions, context-free grammars, pushdown automata, Turing machines and computational complexity.
+Automata
+Turing
+Complexity
+Handwritten PDF
+Open
+7th Sem
+Cloud Computing & Virtualization (CCV)
+Cloud service models (IaaS, PaaS, SaaS), virtualization technologies, container orchestration, AWS/GCP fundamentals and cloud deployment strategies.
+Cloud
+Virtualization
+AWS
+Handwritten PDF
+Open
+7th Sem
+Data Science & Analytics (DSAA)
+Data collection & preprocessing, exploratory data analysis, statistical modeling, data visualization, machine learning pipelines and big data tools.
+Data Science
+Analytics
+Visualization
+Handwritten PDF
+Open
+7th Sem
+Engineering Economics
+Time value of money, present worth analysis, annual worth, rate of return, depreciation, break-even analysis and economic decision making.
+Economics
+IRR
+Depreciation
+Handwritten PDF
+Open
+7th Sem
+Engineering Professional Practice (EPP)
+Engineering ethics, intellectual property, professional codes of conduct, legal frameworks, project management and report writing standards.
+Ethics
+IP
+Professional
+Handwritten PDF
+Open
+7th Sem
+Network & Cyber Security (NCS)
+Cryptographic algorithms, public-key infrastructure, network attacks & defenses, firewalls, intrusion detection, and security protocols.
+Cryptography
+Firewalls
+IDS
+Handwritten PDF
+Open
+7th Sem
+Oracle (Elective)
+Oracle Database fundamentals, PL/SQL programming, stored procedures, triggers, cursors, Oracle Forms and advanced SQL concepts.
+Oracle DB
+PL/SQL
+Triggers
+Handwritten PDF
+Open
+All files are on Google Drive
+Every handwritten PDF -- 5th, 6th and 7th semester -- is in one shared Drive folder.
+No sign-in needed. Just open and download.
+Open Drive Folder
+Shyam
+AI — Full Stack
+Building intelligent systems and beautiful products from Nepal. Final year BE Computer Engineering at NCIT, Pokhara University.
+Python
+JS
+AI/ML
+CV
+GitHub
+LinkedIn
+YouTube
+Instagram
+Facebook
+Navigate
+→
+Home
+→
+About
+→
+Skills
+→
+Projects
+→
+Experience
+→
+Gallery
+Explore
+→
+Certificates
+→
+Contact
+→
+Notes
+→
+Research
+→
+Resume
+Contact
+Email
+shyamkishorsah950@gmail.com
+Location
+Balkumari, Lalitpur, Nepal
+Status
+Available for work
+Education
+NCIT, Pokhara University
+&copy; 2025
+Shyam Kishor Sah . Crafted with ❤
+in Nepal.
+All systems operational

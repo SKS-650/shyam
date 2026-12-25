@@ -1,0 +1,634 @@
+Shyam Kishor Sah | Full Stack Developer & AI/ML Enthusiast
+?? Python
+?? AI / ML
+?? CV
+? FastAPI
+SHYAM
+KISHOR
+SAH
+Full Stack Developer & AI/ML Engineer
+0%
+Initializing systems
+Shyam
+&#x1F3E0; Home
+&#x1F464; About
+&#x1F9E0; Skills
+&#x1F680; Projects
+&#x1F4DC; Certificates
+&#x1F4BC; Experience
+&#x1F5BC;&#xFE0F; Gallery
+&#x1F4D3; Notes
+&#x1F4E7; Contact
+Resume
+&#x1F3E0; Home
+&#x1F464; About
+&#x1F9E0; Skills
+&#x1F680; Projects
+&#x1F4DC; Certificates
+&#x1F4BC; Experience
+&#x1F5BC;&#xFE0F; Gallery
+&#x1F4D3; Notes
+&#x1F4E7; Contact
+Download Resume
+&#x1F44B;
+Hello from Nepal — I'm available for opportunities
+Shyam
+Kishor Sah
+I am a
+Final year BE Computer Engineering student at NCIT, Pokhara University .
+Passionate about building intelligent systems — from deep learning models to
+full-stack web apps. Exploring AI, Computer Vision, Robotics, and Smart Healthcare.
+Download Resume
+View Projects
+Contact Me
+7
+Projects
+15
+Certificates
+22
+Technologies
+4
+Research Areas
+&#x1F40D;
+Python
+&#x1F916;
+AI / ML
+&#x1F4F7;
+Computer Vision
+&#x1F916;
+Robotics
+Scroll
+About Me
+Who I Am & What I Do
+A passionate developer and researcher from Nepal, building the future one line of code at a time.
+Shyam Kishor Sah
+Full Stack Developer & AI/ML Enthusiast
+Balkumari, Lalitpur, Nepal
+Hey! I'm Shyam — a final-year BE Computer Engineering student at
+Nepal College of Information Technology (NCIT) , Pokhara University.
+My journey into programming started with curiosity about how computers "think," and quickly evolved into a deep
+passion for Artificial Intelligence and its real-world applications.
+I love building things that matter — whether it's a full-stack web application, a computer vision system,
+or an AI-powered healthcare tool for rural communities. I believe technology should be accessible, impactful,
+and elegant . Problem-solving is my superpower, and I approach every challenge with curiosity and determination.
+Beyond coding, I'm deeply interested in robotics, edge computing, and how AI can transform healthcare in
+developing nations. My goal is to contribute to research that bridges the gap between cutting-edge AI and
+communities that need it most.
+Lalitpur, Nepal
+BE Computer Engineering (2023 – Present)
+Open to Opportunities
+AI Researcher
+Hire Me
+Resume
+&#x1F680;
+7
+Projects Built
+&#x1F4DC;
+15
+Certificates
+&#x1F9EA;
+4
+Research Areas
+&#x1F511;
+8
+Project Categories
+Quick Facts
+NCIT — Nepal College of Information Technology
+BE Computer Engineering, Pokhara University
+AI/ML · Deep Learning · Computer Vision · Robotics
+Python · Java · JavaScript · C · C++ · Dart
+Building impactful AI solutions for real-world problems
+shyamkishorsah950@gmail.com
+&#x1F5FA;&#xFE0F; My Journey
+2024 – Present
+Final Year — AI Research & Project Development
+2023
+Completed Plus 2 Science — Computer Science & Mathematics
+2023
+Began BE Computer Engineering at NCIT
+2021
+Completed SEE — Science education foundation
+Arsenal
+&#x1F9E9; Tech Stack
+The tools and technologies I use to build intelligent, scalable systems.
+&#x1F4BB;
+Programming
+&#x1F40D;
+Python
+&#x1F511;
+Java
+&#x1F7E8;
+JavaScript
+&#x2699;&#xFE0F;
+C
+&#x1F527;
+C++
+&#x1F3AF;
+Dart
+&#x1F3A8;
+Frontend
+&#x1F310;
+HTML5
+&#x1F3A8;
+CSS3
+&#x1F7E8;
+JavaScript
+&#x1F4F1;
+Flutter
+&#x2699;&#xFE0F;
+Backend
+&#x1F9E9;
+FastAPI
+&#x1F7E9;
+Node.js
+&#x1F517;
+REST API
+&#x1F5C4;&#xFE0F;
+Databases
+&#x1F5C4;&#xFE0F;
+PostgreSQL
+&#x1F5C4;&#xFE0F;
+MySQL
+&#x1FAB6;
+SQLite
+&#x1F525;
+Firebase
+&#x1F916;
+AI / ML
+Core Focus
+&#x1F9E0;
+TensorFlow
+&#x1F525;
+PyTorch
+&#x1F4CA;
+Scikit-learn
+&#x1F4F7;
+OpenCV
+&#x1F522;
+NumPy
+&#x1F43C;
+Pandas
+&#x1F917;
+Transformers
+&#x1F441;&#xFE0F;
+Computer Vision
+&#x1F30A;
+Deep Learning
+&#x1F6E0;&#xFE0F;
+Dev Tools
+&#x1F33F;
+Git
+&#x1F419;
+GitHub
+&#x1F4BB;
+VS Code
+&#x1F433;
+Docker
+&#x1F427;
+Linux
+&#x1F3A8;
+Figma
+Expertise
+&#x1F9E0; Skills & Expertise
+Core competencies across AI/ML, development, and research domains.
+&#x1F4BB;
+Programming
+Proficient in Python, Java, JavaScript, C, C++, and Dart. Clean, efficient, and maintainable code.
+Advanced
+&#x1F3A8;
+Frontend Dev
+Building responsive, beautiful UIs with HTML5, CSS3, JavaScript, and Flutter for cross-platform apps.
+Proficient
+&#x2699;&#xFE0F;
+Backend Dev
+RESTful APIs with FastAPI and Node.js, database management with PostgreSQL, MySQL, Firebase.
+Proficient
+&#x1F916;
+Artificial Intelligence
+Designing and implementing AI systems using TensorFlow, PyTorch, and Transformers for real-world impact.
+Advanced
+&#x1F4CA;
+Machine Learning
+Supervised, unsupervised, and reinforcement learning. Feature engineering, model training and evaluation.
+Advanced
+&#x1F30A;
+Deep Learning
+CNNs, RNNs, Transformers, GANs. Architectures for image, text, and sequential data problems.
+Proficient
+&#x1F4F7;
+Computer Vision
+Object detection, image segmentation, face recognition, and medical imaging using OpenCV and deep learning.
+Advanced
+&#x1F916;
+Robotics
+Embedded systems, sensor integration, ESP32 automation, IoT and smart home solutions.
+Intermediate
+&#x1F9BE;
+Problem Solving
+Algorithmic thinking, data structures, competitive programming, and creative approach to complex challenges.
+Advanced
+Portfolio
+&#x1F680; Featured Projects
+A selection of my best work — AI systems, full-stack apps, and IoT solutions.
+&#x26A1;
+AI Healthcare Assistant
+'"/>
+View
+&#x1F916; AI / ML
+Python
+TensorFlow
+FastAPI
+NLP
+AI Healthcare Assistant for Rural Areas
+An intelligent healthcare assistant that provides symptom analysis, disease prediction, and medical guidance for rural communities lacking specialist access. Built with NLP and medical AI models.
+2024
+Details ?
+&#x1F9EA;
+Face Disease Detection
+'"/>
+View
+&#x1F441;&#xFE0F; Computer Vision
+OpenCV
+PyTorch
+CNN
+Medical AI
+Face Disease Detection System
+A deep learning computer vision system that detects facial skin diseases and conditions using convolutional neural networks. Achieves high accuracy on dermatological classification tasks.
+2024
+Details ?
+&#x1F3E0;
+Smart Home Automation
+'"/>
+View
+&#x1F916; IoT / Robotics
+ESP32
+C++
+IoT
+Firebase
+Smart Home Automation using ESP32
+A complete smart home system built on ESP32 microcontrollers with real-time control via mobile app, voice commands, sensor automation, and cloud integration using Firebase.
+2023
+Details ?
+&#x1F3E5;
+Student Management System
+'"/>
+View
+&#x1F4BB; Full Stack
+Python
+FastAPI
+PostgreSQL
+Flutter
+Student Management System
+A full-featured student management platform with attendance tracking, grade management, reports, and a Flutter mobile app. Backend powered by FastAPI and PostgreSQL.
+2023
+Details ?
+&#x1F6CD;&#xFE0F;
+ShopNepal Online Shopping App
+'" />
+View
+&#x1F6D2; Full Stack / Django
+Django 5.2
+Python
+Bootstrap 5
+eSewa
+SQLite3
+ShopNepal -- Online Shopping App
+Production-ready Django e-commerce platform with shopping cart, smart coupon system, eSewa & PhonePe payment gateways, wishlist, order tracking, and an admin analytics dashboard with Chart.js.
+2025
+Details &#x2192;
+&#x1F697;
+Automobile Suspension Simulation
+'" />
+View
+&#x1F697; Simulation
+Python
+NumPy
+Matplotlib
+Physics
+ODE
+Automobile Suspension System Simulation
+Physics-based simulation of an automobile suspension system using Python. Models a quarter-car suspension dynamics with ODE solvers, visualizes displacement and velocity over time for bump response analysis.
+2024
+Details &#x2192;
+&#x1F9EE;
+Gate Virtual Calculator
+'" />
+View
+&#x1F9EE; Tools
+Python
+Tkinter
+GUI
+Logic Gates
+Gate Virtual Calculator
+A virtual calculator application that simulates digital logic gates (AND, OR, NOT, NAND, NOR, XOR, XNOR). Built with Python and Tkinter for intuitive Boolean expression evaluation and circuit education.
+2024
+Details &#x2192;
+View All Projects
+Research
+&#x1F9EA; Research Interests
+Areas I'm passionate about exploring and contributing to through research and development.
+&#x1F916;
+Artificial Intelligence
+General AI, AGI research, intelligent agents, and reasoning systems that can learn and adapt.
+Core Interest
+&#x1F4CA;
+Machine Learning
+Novel ML algorithms, transfer learning, few-shot learning, and efficient model training techniques.
+Active Study
+&#x1F30A;
+Deep Learning
+Neural architecture design, attention mechanisms, and scaling laws for large neural networks.
+Research Focus
+&#x1F4F7;
+Computer Vision
+Medical image analysis, scene understanding, real-time detection, and visual perception systems.
+Project Active
+&#x26A1;
+Medical AI
+AI-driven diagnostics, disease prediction, rural healthcare solutions, and medical imaging AI.
+Passion Area
+&#x1F916;
+Robotics
+Autonomous systems, robot perception, motion planning, and human-robot interaction design.
+Exploring
+&#x1F393;
+Human-Computer Interaction
+Intuitive interfaces, voice UI, gesture control, and accessibility-first design for AI systems.
+Interest
+&#x1F9E9;
+Edge AI
+Deploying AI on resource-constrained devices, model compression, TinyML, and on-device inference.
+Future Focus
+&#x1F5A5;&#xFE0F;
+Smart Healthcare
+Bridging AI and healthcare in developing nations — accessible, affordable, and impactful medical AI tools.
+Mission
+Milestones
+&#x1F4A1; Achievements & Highlights
+Key milestones, accomplishments, and things I'm proud of along my journey.
+&#x1F393;
+BE Computer Engineering — Final Year
+Pursuing BE at NCIT, Pokhara University with deep focus on AI/ML and Computer Vision. Expected graduation 2025.
+2021 &ndash; Present
+&#x1F680;
+7+ Real-World Projects
+Built end-to-end systems — Automobile Detection (YOLOv8), Gate Virtual Assistant (Raspberry Pi + AI), Smart Healthcare Dashboard, and more.
+AI . IoT . Web
+&#x1F4DC;
+15+ Verified Certifications
+IEEE membership, IEEE Computer Society, ICOIICS 2026 International Research Conference, National AI Hackathon, Academic GPA awards, Django & Git certifications, Hardware Fellowships, TEDx, Elocution award, and Full Municipality Scholarship.
+Verified
+&#x1F9E0;
+Medical AI Research
+Actively researching AI-driven diagnostic tools for rural Nepal -- bridging the healthcare gap using Computer Vision and Edge AI on low-cost hardware.
+Ongoing Research
+&#x1F310;
+17+ Technologies Mastered
+From Python, TensorFlow, PyTorch and OpenCV to React, FastAPI, Flutter, Arduino and Raspberry Pi -- full-spectrum developer.
+Full Stack + AI
+&#x1F3C6;
+Open Source & Community
+Active on GitHub (@SKS-650) with public repositories for AI and IoT projects. LeetCode practitioner solving DSA problems regularly.
+GitHub . LeetCode
+What I Offer
+&#x1F4BC; My Services
+Areas where I can help you build something amazing.
+&#x1F916;
+AI Solutions
+Custom AI model development, integration, and deployment. From concept to production-ready intelligent systems.
+Model Design & Training
+API Integration
+AI Consulting
+&#x1F4CA;
+Machine Learning
+Data analysis, predictive modeling, feature engineering, and ML pipeline development for business problems.
+Predictive Models
+Data Analysis
+ML Pipelines
+&#x1F4F7;
+Computer Vision
+Object detection, image classification, face recognition, medical imaging, and real-time vision systems.
+Object Detection
+Image Segmentation
+Medical Imaging
+&#x1F310;
+Web Development
+Full-stack web applications using modern frameworks, responsive design, and RESTful API development.
+Full Stack Apps
+REST APIs
+UI/UX Implementation
+&#x1F4F1;
+Mobile Development
+Cross-platform mobile apps with Flutter — beautiful, performant, and deployed on both iOS and Android.
+Flutter Apps
+Firebase Backend
+Cross-Platform
+&#x1F9EA;
+Research & Prototyping
+Technical research, proof-of-concept development, academic paper implementation, and innovation prototyping.
+POC Development
+Technical Research
+Innovation Projects
+Competitive
+?? Coding Profiles
+Where I practice, compete, and sharpen my problem-solving skills.
+GitHub
+@SKS-650
+&#x1F3C5; Repositories & Contributions
+LeetCode
+@shyamkishorsah
+DSA Problem Solving
+Codeforces
+@shyamkishorsah
+&#x1F525; Competitive Programming
+CodeChef
+@shyamkishorsah
+&#x1F3C5; Monthly Contests
+HackerRank
+@shyamkishorsah
+&#x1F331; Skill Certifications
+Open Source
+&#x1F419; GitHub Showcase
+My open-source contributions and pinned repositories — all code, always learning.
+&#x1F3C6; GitHub Profile
+Open Source
+Explore my open-source work, active repositories, and ongoing projects on GitHub. This section highlights selected repos and links to my latest code.
+SKS-650
+GitHub handle
+3+
+Pinned repos
+AI / IoT
+Primary focus
+View GitHub Profile
+&#x1F4C8; Pinned Repositories
+ai-healthcare-assistant
+Public
+AI-powered healthcare assistant for rural Nepal using NLP and medical AI
+Python
+&#x1F3C5; —
+—
+face-disease-detection
+Public
+Deep learning model for facial skin disease classification using CNN
+Python
+&#x1F3C5; —
+smart-home-esp32
+Public
+IoT smart home automation system with ESP32 and Firebase
+C++
+&#x1F3C5; —
+View All Repositories
+Credentials
+&#x1F4DC; Certifications & Learning
+13 verified credentials — international research conference, academic excellence, web development, hardware fellowships, competitions, and community recognition.
+&#x1F52C;
+Research Conference
+1 Certificate
+ICOIICS 2026
+Intelligent Computing & Security
+International Conference
+&#x1F393;
+Academic Excellence
+3 Certificates
+4.0 GPA — 4th Semester
+3.95 GPA — 2nd Semester
+3.87 GPA — 1st Semester
+NCIT · Pokhara University
+&#x1F310;
+Web Development
+2 Certificates
+Django Web Development
+Git & GitHub
+Udemy · Simplilearn
+&#x1F527;
+Hardware Fellowship
+2 Certificates
+Hardware Fellowship — NCIT
+Hardware Fellowship — Pulchowk
+NCIT · Pulchowk Campus
+&#x1F3C6;
+Events & Competitions
+3 Certificates
+National AI Hackathon 2026
+TEDx NCIT
+3rd Position — Elocution
+National Level · NCIT
+&#x1F4DC;
+Scholarship & Recognition
+1 Certificate
+Samman Patra — Full Scholarship
+BE Computer Engineering
+Municipality · Nepal
+&#x2328;&#xFE0F;
+Skills Certification
+1 Certificate
+52 WPM Typing Speed
+Verified typing proficiency
+Typing Certification
+View All Certificates
+Journey
+&#x1F4BC; Experience & Education
+My journey from passionate student to AI developer — every step matters.
+2023 – Present
+BE Computer Engineering
+Nepal College of Information Technology (NCIT), Pokhara University
+Final year student specializing in AI/ML, Computer Vision, and Full Stack Development. Active in research projects and hackathons.
+Final Year
+AI/ML Focus
+2022 – Present
+Personal Projects & Open Source
+Self-Directed Learning & Development
+Building AI-powered applications, contributing to open source, and continuously expanding skills through hands-on project development.
+4 Featured Projects
+Open Source
+2023 – Present
+AI Research & Learning
+Academic Research | NCIT
+Exploring Medical AI, Computer Vision, and Edge Computing through independent research, academic projects, and online courses.
+Research
+Medical AI
+2025 – Future
+Internship / Full-Time Role
+Seeking Opportunities &#x1F680;
+Looking for an AI/ML or Full Stack internship or entry-level role where I can apply my skills and make a real impact. Open to remote and on-site positions.
+Available Now
+Open to Work
+Full Timeline
+FAQ
+&#x2705; Frequently Asked Questions
+Answers to things people often ask me about.
+&#x1F3E5; What are you currently studying?
+I'm a final-year BE Computer Engineering student at Nepal College of Information Technology (NCIT), affiliated with Pokhara University in Kathmandu, Nepal. My focus is on AI/ML, Computer Vision, and Full Stack Development.
+&#x1F4BC; Are you open to internships or jobs?
+Absolutely! I'm actively looking for internship opportunities, freelance projects, and full-time roles in AI/ML engineering, Full Stack Development, or Computer Vision. I'm open to both remote and on-site positions.
+&#x1F916; What's your main area of interest in AI?
+My primary passion is Medical AI — specifically, building AI systems that can help diagnose diseases and provide healthcare guidance in rural and resource-limited settings. I'm also deeply interested in Computer Vision, Deep Learning, and Edge AI.
+&#x1F310; Can you work with international clients/teams?
+Yes! I'm comfortable working remotely with international teams and clients. I communicate clearly in English and I'm used to asynchronous collaboration across time zones.
+&#x1F9E9; How quickly do you learn new technologies?
+I'm a fast learner by nature. I've picked up frameworks, tools, and new domains quickly throughout my projects. I believe in understanding fundamentals deeply, which makes adapting to new technologies much easier.
+&#x1F4E7; How can I contact you?
+The best way to reach me is via email at shyamkishorsah950@gmail.com
+. You can also connect on LinkedIn or GitHub. I typically respond within 24 hours.
+&#x1F4DD;
+Let's Build Something Amazing Together
+I'm a final-year BE Computer Engineering student from Nepal, passionate about AI and building impactful products.
+Whether it's a collaboration, internship, or just a conversation — I'd love to connect.
+Let's Talk
+Download Resume
+View Projects
+Open to Opportunities
+Let's build something extraordinary
+together.
+From AI systems to full-stack apps — I turn ideas into polished products.
+Get in Touch
+Resume
+Shyam
+AI · Full Stack
+Building intelligent systems and beautiful products from Nepal. Final year BE Computer Engineering at NCIT, Pokhara University.
+Python
+JS
+AI/ML
+CV
+GitHub
+LinkedIn
+YouTube
+Instagram
+Facebook
+Navigate
+→
+Home
+→
+About
+→
+Skills
+→
+Projects
+→
+Experience
+→
+Gallery
+Explore
+→
+Certificates
+→
+Contact
+→
+Notes
+→
+Research
+→
+Resume
+Contact
+Email
+shyamkishorsah950@gmail.com
+Location
+Balkumari, Lalitpur, Nepal
+Status
+Available for work
+Education
+NCIT, Pokhara University
+&copy; 2025
+Shyam Kishor Sah . Crafted with ❤
+in Nepal.
+All systems operational

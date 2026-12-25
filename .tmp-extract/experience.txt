@@ -1,0 +1,260 @@
+Experience | Shyam Kishor Sah -- Full Stack Developer & AI/ML Enthusiast
+&#x1F40D; Python
+&#x1F916; AI / ML
+&#x1F4F7; CV
+&#x26A1; FastAPI
+SHYAM
+KISHOR
+SAH
+Full Stack Developer & AI/ML Engineer
+0%
+Initializing systems
+Shyam
+&#x1F3E0; Home
+&#x1F464; About
+&#x1F9E0; Skills
+&#x1F680; Projects
+&#x1F4DC; Certificates
+&#x1F4BC; Experience
+&#x1F5BC;&#xFE0F; Gallery
+&#x1F4D3; Notes
+&#x1F4E7; Contact
+Resume
+&#x1F3E0; Home
+&#x1F464; About
+&#x1F9E0; Skills
+&#x1F680; Projects
+&#x1F4DC; Certificates
+&#x1F4BC; Experience
+&#x1F5BC;&#xFE0F; Gallery
+&#x1F4D3; Notes
+&#x1F4E7; Contact
+Download Resume
+My Journey
+Education & Experience
+Professional journey from classroom to AI developer — education, projects, research.
+&#x1F3E5;
+4 yrs
+Education
+&#x1F680;
+7
+Projects
+&#x1F9EA;
+4
+Research Areas
+&#x1F4DC;
+15
+Certifications
+&#x1F4BC; Experience
+&#x1F3E5; Education
+&#x1F9EA; Research
+&#x1F4A1; Achievements
+2024 — Present
+Current
+Final Year Project & AI Research
+NCIT — Nepal College of Information Technology
+Leading final year capstone project focused on AI-powered healthcare solutions for rural Nepal. Conducting independent research on Medical AI, Computer Vision, and NLP. Collaborating with peers on interdisciplinary AI/IoT solutions.
+Developing AI Healthcare Assistant with NLP + FastAPI backend
+Face Disease Detection system using PyTorch and CNN
+Research on Edge AI deployment for low-resource environments
+Presented research paper at INSSC-2026 (Indo-Nepal Social Science Conference, Assam University, India)
+Mentoring junior students in Python and AI fundamentals
+Python
+AI/ML
+FastAPI
+Research
+2022 — Present
+Full Stack Developer — Personal Projects
+Self-Directed — Open Source Learning
+Building full-stack web and mobile applications to solve real-world problems. Working across the entire stack from database design to UI implementation, while learning through hands-on project development.
+Built Student Management System (FastAPI + Flutter + PostgreSQL)
+Smart Home Automation with ESP32, Firebase, and Flutter app
+Developed REST APIs consumed by mobile and web clients
+Open source contributions and GitHub portfolio building
+FastAPI
+Flutter
+PostgreSQL
+Node.js
+2023 — 2024
+Academic Project Lead
+NCIT — Course Projects
+Led multiple academic projects involving AI/ML implementation, database design, software engineering best practices, and team collaboration within college coursework requirements.
+Database design and implementation with PostgreSQL
+Software Engineering project following Agile methodology
+Computer Networks project — custom protocol design
+Operating Systems — process scheduling simulator
+Java
+Python
+SQL
+Agile
+2025 (Upcoming)
+Seeking
+AI/ML Engineer Internship
+Actively Seeking Opportunities &#x1F680;
+Looking for an internship in AI/ML Engineering, Full Stack Development, or Computer Vision where I can apply my skills, contribute to real products, and grow as a professional engineer.
+Open to Work
+Remote OK
+AI/ML
+Full Stack
+Hire Me
+2023 — 2027
+Final Year
+BE Computer Engineering
+Nepal College of Information Technology (NCIT), Pokhara University
+Balkumari, Lalitpur, Nepal
+Pursuing Bachelor of Engineering in Computer Engineering with strong focus on AI/ML, Computer Vision, and Full Stack Development. Active in research projects, hackathons, and tech clubs.
+Key Courses: AI & ML, Data Structures & Algorithms, Database Systems, Computer Networks, Software Engineering, Operating Systems, Computer Vision, Robotics
+Activities: Final year research project, Hackathon participation, Programming club, Peer tutoring
+Focus Areas: Artificial Intelligence, Machine Learning, Deep Learning, Computer Vision
+Final Year
+AI/ML Specialization
+Pokhara University
+2021 — 2023
+Higher Secondary Education (+2)
+National School of Sciences (NIST), Lainchaur, Kathmandu
+Completed +2 Science with Computer Science elective in 2023 at NIST. Built a strong foundation in Mathematics, Physics, and Computing before starting BE.
+Science Stream
+Computer Science
+Mathematics
+2021
+School Education (SLC / SEE)
+Shree Devnandan Devraj Higher Secondary School
+Completed SEE in 2021 from Shree Devnandan Devraj Higher Secondary School. Developed an early interest in computers, mathematics, and science which laid the foundation for engineering studies.
+Distinction
+Nepal SEE
+&#x26A1;
+Medical AI for Rural Healthcare
+Active Research
+Researching AI-driven diagnostic tools and healthcare assistants specifically designed for rural and resource-limited settings in Nepal. Focus on offline-capable, low-cost solutions using edge AI and NLP.
+NLP
+FastAPI
+TensorFlow
+Edge AI
+&#x1F4F7;
+Facial Disease Detection using Deep Learning
+Completed
+Researched and implemented a CNN-based system for detecting and classifying facial skin diseases. Explored transfer learning techniques, Grad-CAM explainability, and dataset augmentation for medical imaging.
+PyTorch
+ResNet
+Grad-CAM
+Medical Imaging
+&#x1F9E9;
+Edge AI & TinyML
+Exploring
+Investigating model compression, quantization, and pruning techniques for deploying ML models on resource-constrained microcontrollers and edge devices (ESP32, Raspberry Pi).
+TinyML
+ESP32
+Quantization
+&#x1F916;
+Robotics & Autonomous Systems
+Learning
+Studying autonomous robot navigation, sensor fusion, and robot perception. Practical exploration through ESP32-based IoT and smart home automation projects.
+IoT
+Sensors
+ESP32
+C++
+&#x2728; Research Vision & Future Goals
+Short-term (1-2 years)
+Complete BE with strong final year project in Medical AI
+Publish research findings on AI healthcare for rural Nepal
+Obtain internship in AI/ML or Full Stack development
+Contribute to open-source AI projects
+Long-term (3-5 years)
+Pursue Masters/PhD in AI or Computer Vision
+Build AI products that impact healthcare in South Asia
+Lead a research team working on Medical AI
+Establish a tech startup focused on AI for social good
+&#x1F3E5;
+Academic Excellence
+Consistently strong academic performance in BE Computer Engineering at NCIT with AI/ML specialization focus.
+Ongoing
+&#x1F680;
+7 Featured Projects
+Built featured projects spanning AI, full-stack web, mobile apps, IoT, and computer vision applications.
+Portfolio
+&#x1F4DC;
+15 Certifications
+Earned fifteen documented certificates and recognition records across academics, web development, hardware, AI, and community activities.
+Verified
+&#x1F9EA;
+Medical AI Research
+Pioneering AI healthcare research focused on rural Nepal — building accessible diagnostic tools for underserved communities.
+Impact
+&#x1F310;
+Multi-Domain Technical Mastery
+Proficient across Programming, Web Dev, Mobile Dev, AI/ML, Computer Vision, IoT, and Embedded Systems — versatile full-spectrum developer.
+Versatile
+&#x1F4DD;
+Community & Leadership
+Active in college tech community — mentoring peers, participating in hackathons, and contributing to knowledge-sharing initiatives.
+Community
+&#x1F4AC;
+INSSC-2026 Paper Presenter
+Presented a research paper at the Indo-Nepal Social Science Conference (INSSC) 2026, held at Assam University, India — an international conference covering 5th-semester engineering coursework research.
+International
+&#x1F3EB; Current Learning & Future Roadmap
+&#x1F37E; Currently Learning
+LLMs & Transformers
+MLOps & Model Deployment
+System Design
+Docker & DevOps
+Advanced Computer Vision
+&#x1F3AF; Next up
+Kubernetes
+AWS / GCP (Advanced)
+RAG Systems
+Real-time AI APIs
+&#x2728; Future Exploration
+Neuromorphic Computing
+Brain-Computer Interface
+Quantum ML
+AGI Safety
+Shyam
+AI — Full Stack
+Building intelligent systems and beautiful products from Nepal. Final year BE Computer Engineering at NCIT, Pokhara University.
+Python
+JS
+AI/ML
+CV
+GitHub
+LinkedIn
+YouTube
+Instagram
+Facebook
+Navigate
+→
+Home
+→
+About
+→
+Skills
+→
+Projects
+→
+Experience
+→
+Gallery
+Explore
+→
+Certificates
+→
+Contact
+→
+Notes
+→
+Research
+→
+Resume
+Contact
+Email
+shyamkishorsah950@gmail.com
+Location
+Balkumari, Lalitpur, Nepal
+Status
+Available for work
+Education
+NCIT, Pokhara University
+&copy; 2025
+Shyam Kishor Sah . Crafted with ❤
+in Nepal.
+All systems operational
